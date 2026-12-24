@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records processed without errors,"24 records processed, 0 errors",PASS,Normal input processing
+T02,Missing or empty input,Empty input rejected,Input data is empty or missing.,PASS,Empty input validation
+T03,Constraint violation,Negative value rejected,Constraint violation: negative value.,PASS,Negative value validation

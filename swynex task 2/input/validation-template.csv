@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,valid sensor data,all 24 records processed,PASS,normal input.png
+T02,Missing or empty input,error message displayed,empty input detected,PASS,validation result.png
+T03,Constraint violation,high value flagged,value exceeds threshold,PASS,validation result.png
